@@ -1,0 +1,17 @@
+--- Linear Regression Results (Y = m*X + c) (NEGATIVE AFFINITY CONVENTION) ---
+
+Metric: Docking Score (DS) vs. Heavy Atom Count (HAC)
+  Slope (m): -0.2072
+  Intercept (c): -3.6519
+  R-squared: 0.7832
+
+Metric: Classical Ligand Efficiency (LE) vs. Heavy Atom Count (HAC)
+  Slope (m): 0.0081
+  Intercept (c): -0.5719
+  R-squared: 0.7740
+
+Metric: SILE Score vs. Heavy Atom Count (HAC)
+  Slope (m): -0.0388
+  Intercept (c): -2.3983
+  R-squared: 0.4787
+

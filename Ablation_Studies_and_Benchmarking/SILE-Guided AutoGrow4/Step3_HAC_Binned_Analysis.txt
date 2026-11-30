@@ -1,0 +1,36 @@
+=== SBDD ABLATION: HAC-BINNED AFFINITY ANALYSIS ===
+Question: For a given molecular size, which algorithm discovers better binders?
+
+--- HEAVY ATOM COUNT: < 15 ---
+  DS Baseline   -> Count: 228  | Mean Score: -5.150 (±0.628)
+  SILE Flagship -> Count: 480  | Mean Score: -5.366 (±0.651)
+  Result: SILE is BETTER by 0.216 kcal/mol on average.
+
+--- HEAVY ATOM COUNT: [15 - 20) ---
+  DS Baseline   -> Count: 200  | Mean Score: -6.748 (±0.631)
+  SILE Flagship -> Count: 612  | Mean Score: -7.086 (±0.685)
+  Result: SILE is BETTER by 0.338 kcal/mol on average.
+
+--- HEAVY ATOM COUNT: [20 - 25) ---
+  DS Baseline   -> Count: 205  | Mean Score: -8.013 (±0.734)
+  SILE Flagship -> Count: 839  | Mean Score: -8.478 (±0.704)
+  Result: SILE is BETTER by 0.464 kcal/mol on average.
+
+--- HEAVY ATOM COUNT: [25 - 30) ---
+  DS Baseline   -> Count: 454  | Mean Score: -9.388 (±0.797)
+  SILE Flagship -> Count: 1660 | Mean Score: -9.550 (±0.697)
+  Result: SILE is BETTER by 0.162 kcal/mol on average.
+
+--- HEAVY ATOM COUNT: [30 - 35) ---
+  DS Baseline   -> Count: 621  | Mean Score: -10.040 (±0.610)
+  SILE Flagship -> Count: 1213 | Mean Score: -10.043 (±0.738)
+  Result: SILE is BETTER by 0.003 kcal/mol on average.
+
+--- HEAVY ATOM COUNT: [35 - 40) ---
+  DS Baseline   -> Count: 0    | Mean Score: nan (±nan)
+  SILE Flagship -> Count: 171  | Mean Score: -10.179 (±0.733)
+
+--- HEAVY ATOM COUNT: > 40 ---
+  DS Baseline   -> Count: 0    | Mean Score: nan (±nan)
+  SILE Flagship -> Count: 45   | Mean Score: -10.469 (±0.828)
+

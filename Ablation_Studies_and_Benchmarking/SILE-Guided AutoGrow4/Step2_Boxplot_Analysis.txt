@@ -1,0 +1,47 @@
+=== SBDD ABLATION: BINNED EFFICIENCY ANALYSIS ===
+Question: At equivalent binding affinities, which algorithm uses fewer heavy atoms?
+
+--- DOCKING SCORE INTERVAL: < -12.0 ---
+  DS Baseline   -> No molecules in this interval.
+  SILE Flagship -> Count: 5    | Mean HAC: 31.00 (±0.71)
+
+--- DOCKING SCORE INTERVAL: [-12.0, -11.5) ---
+  DS Baseline   -> Count: 2    | Mean HAC: 33.00 (±0.00)
+  SILE Flagship -> Count: 16   | Mean HAC: 31.81 (±3.53)
+  Result: SILE achieved this affinity using 1.19 FEWER heavy atoms on average.
+
+--- DOCKING SCORE INTERVAL: [-11.5, -11.0) ---
+  DS Baseline   -> Count: 35   | Mean HAC: 30.80 (±1.47)
+  SILE Flagship -> Count: 116  | Mean HAC: 32.24 (±3.88)
+  Result: DS Baseline achieved this affinity using 1.44 FEWER heavy atoms on average.
+
+--- DOCKING SCORE INTERVAL: [-11.0, -10.5) ---
+  DS Baseline   -> Count: 136  | Mean HAC: 31.07 (±1.69)
+  SILE Flagship -> Count: 417  | Mean HAC: 31.60 (±3.19)
+  Result: DS Baseline achieved this affinity using 0.53 FEWER heavy atoms on average.
+
+--- DOCKING SCORE INTERVAL: [-10.5, -10.0) ---
+  DS Baseline   -> Count: 274  | Mean HAC: 30.30 (±2.00)
+  SILE Flagship -> Count: 701  | Mean HAC: 30.32 (±3.20)
+  Result: DS Baseline achieved this affinity using 0.02 FEWER heavy atoms on average.
+
+--- DOCKING SCORE INTERVAL: [-10.0, -9.5) ---
+  DS Baseline   -> Count: 282  | Mean HAC: 29.53 (±2.44)
+  SILE Flagship -> Count: 850  | Mean HAC: 28.52 (±3.12)
+  Result: SILE achieved this affinity using 1.01 FEWER heavy atoms on average.
+
+--- DOCKING SCORE INTERVAL: [-9.5, -9.0) ---
+  DS Baseline   -> Count: 204  | Mean HAC: 28.80 (±2.32)
+  SILE Flagship -> Count: 732  | Mean HAC: 27.04 (±3.45)
+  Result: SILE achieved this affinity using 1.76 FEWER heavy atoms on average.
+
+--- DOCKING SCORE INTERVAL: [-9.0, -8.5) ---
+  DS Baseline   -> Count: 126  | Mean HAC: 26.48 (±3.14)
+  SILE Flagship -> Count: 519  | Mean HAC: 25.68 (±3.81)
+  Result: SILE achieved this affinity using 0.80 FEWER heavy atoms on average.
+
+--- DOCKING SCORE INTERVAL: [-8.5, -8.0) ---
+  DS Baseline   -> Count: 91   | Mean HAC: 23.79 (±2.76)
+  SILE Flagship -> Count: 371  | Mean HAC: 22.94 (±3.95)
+  Result: SILE achieved this affinity using 0.85 FEWER heavy atoms on average.
+
